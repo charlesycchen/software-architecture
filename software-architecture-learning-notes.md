@@ -102,3 +102,7 @@ int main() {
     print_area((Shape*)&s); // ✅ works
 }
 ```
+
+### Interface Segragation Principle (ISP)
+- In general, it is harmful to depend on modules that contain more than you need.
+- If a module has cohesive functionality, it’s fine to keep them together. Group modules by "responsibility" to prevent from fragmenting modules too much.
