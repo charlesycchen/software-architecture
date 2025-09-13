@@ -2,6 +2,13 @@
 
 ## SOLID Principles
 
+### Single Responsibility Principle (SRP)
+> A module should be responsible to one, and only one, actor.
+
+- That word “cohesive” implies the SRP. Cohesion is the force that binds together the code responsible to a single actor.
+- Each module has one reason to change.
+- It focuses on the responsibilities of a class, ensuring that a class has only one reason to change.
+
 ### Liskov Substitution Principle (LSP)
 Introduced by Barbara Liskov (1987):
 > If S is a subtype of T, then objects of type T may be replaced with objects of type S without altering any desirable property of the program (correctness, task performed, etc.).
@@ -106,3 +113,5 @@ int main() {
 ### Interface Segragation Principle (ISP)
 - In general, it is harmful to depend on modules that contain more than you need.
 - If a module has cohesive functionality, it’s fine to keep them together. Group modules by "responsibility" to prevent from fragmenting modules too much.
+- Each client depends only on what it needs.
+- It focuses on the design of interfaces, ensuring that they are not bloated with unnecessary methods, and clients don't depend on methods they don't need.
